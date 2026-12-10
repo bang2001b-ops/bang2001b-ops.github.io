@@ -2,13 +2,15 @@
 
 *Tiếng Việt ở phía dưới.*
 
-Effective date: December 6, 2026
+Effective date: December 10, 2026
 
 This policy explains what information the mobile game **Retired: Build A Cozy Life** ("the game", "we") uses, why, and the choices you have. The game is made by an independent developer. Contact: <support.meowcoan@gmail.com>.
 
 ## 1. Information the game keeps on your device
 
 Your game progress (your character, stats, items, settings and play times) is saved on your device only. We do not create an account for you and we do not ask for your name, contacts, photos or location.
+
+If you use the in-game camera, the photos you choose to save are stored only in your device's photo gallery (folder Pictures/Retired). On Android 9 and below, the game asks for storage permission only to save these photos; if you refuse, the photo is simply not saved. The game does not read your other photos, and photos are never sent to us.
 
 ## 2. Cloud save with Google Play Games
 
@@ -54,13 +56,15 @@ We may update this policy. The new version will be posted at this address with a
 
 # Retired: Build A Cozy Life - Chính sách quyền riêng tư
 
-Ngày hiệu lực: 6 tháng 12 năm 2026
+Ngày hiệu lực: 10 tháng 12 năm 2026
 
 Chính sách này giải thích trò chơi di động **Retired: Build A Cozy Life** ("trò chơi", "chúng tôi") dùng những thông tin nào, để làm gì và bạn có những lựa chọn nào. Trò chơi do một nhà phát triển độc lập làm ra. Liên hệ: <support.meowcoan@gmail.com>.
 
 ## 1. Thông tin trò chơi lưu trên máy của bạn
 
 Tiến độ chơi (nhân vật, chỉ số, vật phẩm, cài đặt và thời gian chơi) chỉ được lưu trên máy của bạn. Chúng tôi không tạo tài khoản cho bạn và không hỏi tên, danh bạ, ảnh hay vị trí của bạn.
+
+Nếu bạn dùng máy ảnh trong trò chơi, ảnh bạn chọn lưu chỉ được lưu vào thư viện ảnh trên máy của bạn (thư mục Pictures/Retired). Trên Android 9 trở xuống, trò chơi xin quyền lưu trữ chỉ để lưu những ảnh này; nếu bạn từ chối thì ảnh không được lưu. Trò chơi không đọc các ảnh khác của bạn và không bao giờ gửi ảnh cho chúng tôi.
 
 ## 2. Lưu đám mây với Google Play Games
 
